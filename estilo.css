@@ -53,7 +53,12 @@ dt { font-weight: 700; color: var(--azul); }
 .limites { background: var(--gelo); }
 .limites p + p { margin-top: 1.1rem; }
 .limites p { max-width: 38rem; }
-footer { background: var(--marca); color: #c3d0e2; padding-block: 2rem; font-size: 1rem; }
+footer { background: var(--marca); color: #c3d0e2; padding-bottom: 2rem; font-size: 1rem; }
+footer h2 { color: #fff; }
+address { display: grid; gap: .75rem; justify-items: start; font-style: normal; font-size: clamp(1.15rem, 1rem + .9vw, 1.6rem); }
+address a { color: #fff; text-decoration-color: var(--ceu); text-underline-offset: .25em; overflow-wrap: anywhere; }
+address a:hover { color: var(--ceu); }
+address a:focus-visible { outline: 3px solid var(--ceu); outline-offset: 4px; }
 
 @media (min-width: 40rem) { dl { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 60rem) {
