@@ -1,0 +1,62 @@
+@font-face {
+  font-family: Archivo; src: url(fontes/archivo.woff2) format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+}
+:root {
+  --marca: #000; /* igual ao fundo da logomarca */
+  --noite: #0c1a33;
+  --azul: #0b57d0;
+  --ceu: #5ab4ff;
+  --gelo: #e9f0fa;
+  --tinta: #111a2b;
+}
+* { box-sizing: border-box; margin: 0; }
+body { font: 1.125rem/1.6 Archivo, system-ui, sans-serif; color: var(--tinta); background: #fff; }
+h1, h2 { font-stretch: 118%; font-weight: 650; line-height: 1.15; letter-spacing: -.015em; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 1.2rem + 2.5vw, 3.1rem); }
+h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem); }
+.largura { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.topo { background: var(--marca); color: #fff; }
+.logo { display: block; width: min(21rem, 85%); height: auto; padding-top: 1rem; margin-left: -1rem; }
+.abertura { display: grid; gap: 2.5rem; padding-block: 2.5rem 4rem; }
+.chamada p { margin-top: 1.5rem; max-width: 34rem; color: #c3d0e2; font-size: 1.2rem; }
+
+.demo { background: var(--noite); border-radius: 1.5rem; padding: 1.5rem; align-self: start; }
+fieldset { border: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+legend { padding: 0; margin-bottom: .75rem; font-weight: 600; }
+fieldset label { position: relative; cursor: pointer; }
+fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+fieldset span { display: block; padding: .45rem .9rem; font-size: 1rem; border: 1px solid #47618c; border-radius: 2rem; }
+fieldset label:hover span { border-color: var(--ceu); }
+input:checked + span { background: var(--ceu); border-color: var(--ceu); color: #04101f; font-weight: 600; }
+input:focus-visible + span { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* As três conversas ocupam a mesma célula: a caixa não muda de altura na troca. */
+.demo { display: grid; grid-template-columns: minmax(0, 1fr); }
+.demo > * { grid-column: 1; }
+.conversa { grid-row: 2; visibility: hidden; display: flex; flex-direction: column; gap: .6rem; margin-top: 1.5rem; }
+.demo:has(#caso-duvida:checked) #duvida,
+.demo:has(#caso-problema:checked) #problema,
+.demo:has(#caso-pessoa:checked) #pessoa { visibility: visible; }
+.morador, .bento { max-width: 85%; padding: .6rem .95rem; line-height: 1.45; border-radius: 1.1rem; }
+.morador { align-self: flex-end; background: var(--azul); border-bottom-right-radius: .25rem; }
+.bento { align-self: flex-start; background: #fff; color: var(--tinta); border-bottom-left-radius: .25rem; }
+.bento small { display: block; margin-top: .3rem; font-size: .9rem; color: #4a5870; }
+.nota { margin-top: .75rem; font-size: 1rem; line-height: 1.5; color: #c3d0e2; }
+.aviso { margin-top: 1rem; font-size: .9rem; color: #9fb0c6; }
+
+.dupla { display: grid; gap: 2rem; padding-block: clamp(3.5rem, 8vw, 6rem); }
+dl { display: grid; gap: 1.75rem 2.5rem; }
+dt { font-weight: 700; color: var(--azul); }
+.limites { background: var(--gelo); }
+.limites p + p { margin-top: 1.1rem; }
+.limites p { max-width: 38rem; }
+footer { background: var(--marca); color: #c3d0e2; padding-block: 2rem; font-size: 1rem; }
+
+@media (min-width: 40rem) { dl { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 60rem) {
+  .abertura { grid-template-columns: 1.1fr 1fr; gap: 4rem; padding-block: 3.5rem 5.5rem; }
+  .dupla { grid-template-columns: 1fr 2fr; gap: 4rem; }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bento Resolve: assistente do condomínio no WhatsApp</title>
+<meta name="description" content="O Bento tira dúvidas dos moradores com base nos documentos do condomínio, registra pedidos com protocolo e chama a administração quando é preciso.">
+<meta name="theme-color" content="#04070f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Bento Resolve">
+<meta property="og:description" content="Assistente virtual do condomínio no WhatsApp.">
+<meta property="og:url" content="https://claudiobento.github.io/bento-resolve-site/">
+<meta property="og:image" content="https://claudiobento.github.io/bento-resolve-site/img/compartilhar.jpg">
+<link rel="icon" href="img/icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="topo">
+  <header class="largura">
+    <img class="logo" src="img/logo.webp" width="876" height="205" alt="Bento Resolve, soluções inteligentes">
+  </header>
+  <main class="largura abertura">
+    <div class="chamada">
+      <h1>O morador pergunta no WhatsApp. O Bento resolve ou chama quem resolve.</h1>
+      <p>Bento é o assistente virtual do condomínio. Ele responde com base nos documentos oficiais, registra pedidos e passa a conversa para a administração quando é preciso.</p>
+    </div>
+
+    <div class="demo">
+      <fieldset>
+        <legend>Veja como ele responde</legend>
+        <label><input type="radio" name="caso" id="caso-duvida" checked><span>Tirar uma dúvida</span></label>
+        <label><input type="radio" name="caso" id="caso-problema"><span>Relatar um problema</span></label>
+        <label><input type="radio" name="caso" id="caso-pessoa"><span>Falar com alguém</span></label>
+      </fieldset>
+
+      <div class="conversa" id="duvida">
+        <p class="morador"><b class="oculto">Morador: </b>Até que horas posso usar o salão de festas?</p>
+        <p class="bento"><b class="oculto">Bento: </b>No sábado, até as 23h. Depois desse horário, o som deve estar desligado.<small>Fonte: Regimento interno</small></p>
+        <p class="nota">A resposta vem da convenção, do regimento ou dos comunicados, com a fonte citada. Se a regra não estiver lá, o Bento diz que não encontrou.</p>
+      </div>
+      <div class="conversa" id="problema">
+        <p class="morador"><b class="oculto">Morador: </b>A lâmpada do corredor do 3º andar queimou.</p>
+        <p class="bento"><b class="oculto">Bento: </b>Posso abrir um protocolo para a administração?</p>
+        <p class="morador"><b class="oculto">Morador: </b>Sim</p>
+        <p class="bento"><b class="oculto">Bento: </b>Pronto. Seu protocolo é o <strong>BNT-2026-000123</strong>.</p>
+        <p class="nota">O morador pode enviar foto ou PDF, consultar o andamento e receber um aviso quando a administração atualiza o protocolo.</p>
+      </div>
+      <div class="conversa" id="pessoa">
+        <p class="morador"><b class="oculto">Morador: </b>Quero falar com uma pessoa.</p>
+        <p class="bento"><b class="oculto">Bento: </b>Encaminhei seu atendimento para a administração, que vai responder por aqui.</p>
+        <p class="nota">A administração recebe um alerta e assume a conversa. Enquanto isso, o Bento fica em silêncio.</p>
+      </div>
+      <p class="aviso">Conversas ilustrativas.</p>
+    </div>
+  </main>
+</div>
+
+<section class="largura dupla">
+  <h2>A administração acompanha tudo em um painel</h2>
+  <dl>
+    <div><dt>Atendimento</dt><dd>Mostra quem espera e há quanto tempo. A resposta escrita no painel chega ao WhatsApp do morador.</dd></div>
+    <div><dt>Protocolos</dt><dd>Os urgentes aparecem primeiro, com relato, fotos e situação.</dd></div>
+    <div><dt>Moradores</dt><dd>Cadastro um a um ou por planilha, conferida antes de gravar.</dd></div>
+    <div><dt>Documentos</dt><dd>Publicou um comunicado, o Bento já responde com base nele.</dd></div>
+  </dl>
+</section>
+
+<section class="limites">
+  <div class="largura dupla">
+    <h2>O que continua com as pessoas</h2>
+    <div>
+      <p>O Bento não autoriza, não faz reservas, não aplica multas e não altera cadastros. Também não informa dados de outros moradores e, por enquanto, não entende áudios.</p>
+      <p>Ele usa inteligência artificial, avisa isso na primeira mensagem e pode errar. Em caso de dúvida, vale o texto da convenção e do regimento.</p>
+      <p class="emergencia"><strong>Em uma emergência, ligue 193 (Bombeiros), 192 (SAMU) ou 190 (Polícia).</strong> O Bento não substitui esses serviços nem a portaria.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="largura">
+    <p>O Bento Resolve está em preparação para o piloto e ainda não atende moradores.</p>
+  </div>
+</footer>
+</body>
+</html>
